@@ -1,0 +1,23 @@
+{
+    "name": "Apocalypse Back",
+    "version": "0.0",
+    "description": "Dev : @xnxxsigma",
+    "main": "xpawpaw.js",
+    "scripts": {
+        "start": "node xpawpaw.js"
+    },
+    "dependencies": {
+        "@whiskeysockets/baileys": "npm:@shennmine/baileys",
+        "axios": "^1.6.0",
+        "body-parser": "^1.20.3",
+         "fs": "latest",
+        "chalk": "^4.1.2",
+        "pino": "^9.5.0",
+        "nodemailer": "^7.0.5",
+        "@octokit/rest": "latest",
+        "readline-sync": "^1.4.10",
+        "telegraf": "^4.16.3",
+        "crypto": "latest",
+        "moment-timezone": "latest"
+    }
+}

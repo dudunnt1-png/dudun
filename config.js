@@ -1,0 +1,3 @@
+module.exports = {
+  BOT_TOKEN: "8217766379:AAFJNT7OPoE_LBXS0O0JHiZVXeWdCr0om-0"
+};
